@@ -1,2 +1,3 @@
-# simple-mobile-app-9vih
-A mobile application for modern development workflows
+# Simple Mobile App 9Vih
+
+A mobile application for modern development workflows.
